@@ -6,18 +6,18 @@ PackageVersion: master
 InstallerType: nullsoft
 UpgradeBehavior: install
 ProductCode: killbots
-ReleaseDate: 2026-11-17
+ReleaseDate: 2026-12-17
 Installers:
 - Architecture: x64
   Scope: user
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/killbots/master/windows/killbots-master-1029-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 9BCBB590BC7C574BC9F2AF6B121060FBA5FD4043EB8B9CEA93311B0647F603DD
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/killbots/master/windows/killbots-master-1060-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: E3A96F67B0EE8C2637921BC90C0A67B928407F44192A5C48672D2E574DCDDB16
   InstallerSwitches:
     Custom: /CurrentUser
 - Architecture: x64
   Scope: machine
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/killbots/master/windows/killbots-master-1029-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 9BCBB590BC7C574BC9F2AF6B121060FBA5FD4043EB8B9CEA93311B0647F603DD
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/killbots/master/windows/killbots-master-1060-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: E3A96F67B0EE8C2637921BC90C0A67B928407F44192A5C48672D2E574DCDDB16
   InstallerSwitches:
     Custom: /AllUsers
 ManifestType: installer

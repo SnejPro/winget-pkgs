@@ -3,14 +3,14 @@
 
 PackageIdentifier: VideoLAN.VLC.Nightly
 PackageVersion: 4.0.0
-ReleaseDate: 2026-11-21
+ReleaseDate: 2026-12-17
 Installers:
 - Architecture: x64
   InstallerType: wix
   Scope: machine
-  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win64-llvm/20261121-0429/vlc-4.0.0-dev-win64-7f0d5b95.msi
-  InstallerSha256: F8F3C743455D9BCE26186E6B85B37CF7F4A10090C2F0A097C66B60DA6F193D86
-  ProductCode: '{2C10E9D6-92E5-4053-8EE1-83F52F0F3369}'
+  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win64-llvm/20261217-0434/vlc-4.0.0-dev-win64-7eda1c15.msi
+  InstallerSha256: 71372CDBA373CFBB4A5FF8E1B196CC8E760543562E0EE06F182FDA4E820D07D5
+  ProductCode: '{CA621885-43EA-46B3-9CCC-4690DAED8D01}'
   AppsAndFeaturesEntries:
   - UpgradeCode: '{D2E0205B-0D3A-46E2-ADF7-0504FF48CF04}'
   InstallationMetadata:
@@ -22,14 +22,14 @@ Installers:
   - RelativeFilePath: vlc-4.0.0-dev\vlc.exe
   - RelativeFilePath: vlc-4.0.0-dev\vlc-cache-gen.exe
   - RelativeFilePath: vlc-4.0.0-dev\vlc-preparser.exe
-  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win64-llvm/20261121-0429/vlc-4.0.0-dev-win64-7f0d5b95.zip
-  InstallerSha256: C4A2950C9A4182E38D7024EF5BDE91F19B7F517EA5661DCBF750863282689EF7
+  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win64-llvm/20261217-0434/vlc-4.0.0-dev-win64-7eda1c15.zip
+  InstallerSha256: EC029A14C098FF5E6BE223D916344C35D355EE5ADC62D13C6CFBD0E9EF0A2EAE
 - Architecture: arm64
   InstallerType: wix
   Scope: machine
-  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261121-0436/vlc-4.0.0-dev-winarm64-7f0d5b95.msi
-  InstallerSha256: 3F3489CB002CBC67B7DB1C8CDC8030EB135AD0AA51F064A092A15DCEBCBEE2D7
-  ProductCode: '{985C62E3-D5B0-4177-A6A4-EF91D4356E8E}'
+  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261217-0444/vlc-4.0.0-dev-winarm64-7eda1c15.msi
+  InstallerSha256: 5F924896000AB7B8EFCD1B3E87915E379FC75D1CE53FAA4190E11639CB0E9AD8
+  ProductCode: '{95327BE9-B703-4D83-B411-0A9FAF27C7F5}'
   AppsAndFeaturesEntries:
   - UpgradeCode: '{D2E0205B-0D3A-46E2-ADF7-0504FF48CF04}'
   InstallationMetadata:
@@ -41,13 +41,13 @@ Installers:
   - RelativeFilePath: vlc-4.0.0-dev\vlc.exe
   - RelativeFilePath: vlc-4.0.0-dev\vlc-cache-gen.exe
   - RelativeFilePath: vlc-4.0.0-dev\vlc-preparser.exe
-  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261121-0436/vlc-4.0.0-dev-winarm64-7f0d5b95.zip
-  InstallerSha256: 6F0F17B6B978C6966B7EC8B35AABC493CA97E125FE43CDF8F85D3DC9759D7F03
+  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win64-arm-llvm/20261217-0444/vlc-4.0.0-dev-winarm64-7eda1c15.zip
+  InstallerSha256: E4FB7D06D3E55B4FCF7DA2C1F19CDEEEE2D416398C8E7D5960D5ED3E156B6A78
 - Architecture: x86
   InstallerType: wix
   Scope: machine
-  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win32-llvm/20261121-0422/vlc-4.0.0-dev-win32-7f0d5b95.msi
-  InstallerSha256: 6A6F11F3ABADCE873B152E8127119F700E0F197E4639E2C7E27E5EB089C517A0
+  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win32-llvm/20261217-0433/vlc-4.0.0-dev-win32-7eda1c15.msi
+  InstallerSha256: E953EAB701FEC501D747196D4A1341A86AE68A81D3C19F143FDCFE3B51EB50F9
   AppsAndFeaturesEntries:
   - UpgradeCode: '{D2E0205B-0D3A-46E2-ADF7-0504FF48CF04}'
   InstallationMetadata:
@@ -59,7 +59,7 @@ Installers:
   - RelativeFilePath: vlc-4.0.0-dev\vlc.exe
   - RelativeFilePath: vlc-4.0.0-dev\vlc-cache-gen.exe
   - RelativeFilePath: vlc-4.0.0-dev\vlc-preparser.exe
-  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win32-llvm/20261121-0422/vlc-4.0.0-dev-win32-7f0d5b95.zip
-  InstallerSha256: E214358EBF742ABA271CBA523B1636870666A822C7971C657FE863DAEBCD1F83
+  InstallerUrl: https://artifacts.videolan.org/vlc/nightly-win32-llvm/20261217-0433/vlc-4.0.0-dev-win32-7eda1c15.zip
+  InstallerSha256: EC121C948AB32E79F68420D7AD69D0BE6D68FC03FF23492D334FC44390701B10
 ManifestType: installer
 ManifestVersion: 1.28.0
